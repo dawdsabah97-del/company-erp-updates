@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "downloadUrl": "https://github.com/dawdsabah97-del/company-erp-updates/releases/download/v2.1.0/CompanyErp_Update.zip",
-  "notesKu": "• وەشانی نوێی ٢.٠.٠ و چارەسەری هاوتاکردنەوەی بڕی کۆگا لە کاتی فرۆشتن و کڕین\n• بەستنەوەی نرخی دۆلاری گشتی بە بەشی ڕێکخستنەکان و بڕی سەرەتایی کۆگا\n• گەڕانی ڕاستەوخۆ بە کۆد (SKU) و ناو لەناو ڕیزی پسوولەکان و زیادبوونی خۆکاری ڕیز\n• دیاریکردنی جۆری دراو لەسەر ناونیشانی پسوولە و لابردنی SKU لە کاتی پرینت\n• سنووردارکردنی نرخی فرۆشیار تەنها لەسەر نرخی تاک لە فرۆشتن، گەڕاوە و کۆگا",
-  "notesAr": "• الإصدار ٢.٠.٠ ومعالجة مزامنة أرصدة المخزن عند البيع وتعديل الشراء\n• ربط سعر صرف الدولار العام بقسم الإعدادات والرصيد الافتتاحي للمخزن\n• البحث المباشر بالكود (SKU) والاسم داخل سطور الفواتير والإضافة التلقائية للسطور\n• إظهار نوع العملة في عنوان الفاتورة وإخفاء كود SKU عند الطباعة\n• تخصيص عرض الأسعار للبائع على سعر المفرد فقط في المبيعات والمرتجعات والمخزن",
-  "notesEn": "• Release 2.0.0 with inventory stock sync fix on sales and purchase edits\n• Linked global USD exchange rate to Settings and opening stock valuation\n• Inline row search by SKU & Name with automatic new row addition\n• Added currency title on invoices and removed SKU column from print layout\n• Restricted seller accounts to Retail pricing only across Sales, Returns, and Inventory",
+  "version": "2.2.0",
+  "downloadUrl": "https://github.com/dawdsabah97-del/company-erp-updates/releases/download/v2.2.0/CompanyErp_Update.zip",
+  "notesKu": "• زیادکردنی بەشی داواکاری کڕین (Purchase Orders - PO) لەگەڵ چاپکردن و گۆڕینی خۆکار بۆ وەسڵی کڕین\n• زیادکردنی خانەی ناوی سەر پسوولە / وەرگر (Billing Name) لە بەشی فرۆشتن\n• زیادکردنی ستوونی باڵانسی دوای مامەڵە بۆ ڕاپۆرتی مامەڵەی سندوقەکان",
+  "notesAr": "• إضافة قسم أوامر الشراء (Purchase Orders - PO) مع الطباعة والتحويل المباشر لفاتورة شراء\n• إضافة حقل الاسم على الفاتورة / المستلم (Billing Name) في قسم المبيعات\n• إضافة عمود الرصيد التراكمي بعد كل حركة في تقرير حركات الصناديق",
+  "notesEn": "• Added Purchase Orders (PO) module with printing and one-click conversion to Purchase Invoice\n• Added optional Billing Name / Receiver field on Sales Invoices\n• Added Running Balance (Balance After) column to Safebox Ledger report",
   "isMandatory": true
 }
