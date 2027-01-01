@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
-  "downloadUrl": "https://github.com/dawdsabah97-del/company-erp-updates/releases/download/v2.2.0/CompanyErp_Update.zip",
-  "notesKu": "• زیادکردنی بەشی داواکاری کڕین (Purchase Orders - PO) لەگەڵ چاپکردن و گۆڕینی خۆکار بۆ وەسڵی کڕین\n• زیادکردنی خانەی ناوی سەر پسوولە / وەرگر (Billing Name) لە بەشی فرۆشتن\n• زیادکردنی ستوونی باڵانسی دوای مامەڵە بۆ ڕاپۆرتی مامەڵەی سندوقەکان",
-  "notesAr": "• إضافة قسم أوامر الشراء (Purchase Orders - PO) مع الطباعة والتحويل المباشر لفاتورة شراء\n• إضافة حقل الاسم على الفاتورة / المستلم (Billing Name) في قسم المبيعات\n• إضافة عمود الرصيد التراكمي بعد كل حركة في تقرير حركات الصناديق",
-  "notesEn": "• Added Purchase Orders (PO) module with printing and one-click conversion to Purchase Invoice\n• Added optional Billing Name / Receiver field on Sales Invoices\n• Added Running Balance (Balance After) column to Safebox Ledger report",
+  "version": "2.2.1",
+  "downloadUrl": "https://github.com/dawdsabah97-del/company-erp-updates/releases/download/v2.2.1/CompanyErp_Update.zip",
+  "notesKu": "• زیادکردنی بەشی داواکاری کڕین (Purchase Orders - PO) و گۆڕینی خۆکار بۆ وەسڵی کڕین\n• زیادکردنی دوگمەکانی (+ و -) بۆ بڕی کاڵا و خانەی ناوی وەرگر (Billing Name) لە فرۆشتن\n• چارەسەرکردنی کێشەی نوێبوونەوەی پۆلێن و بڕگەکان لە بەشی خەرجییەکان\n• زیادکردنی ستوونی باڵانسی دوای مامەڵە بۆ ڕاپۆرتی مامەڵەی سندوقەکان",
+  "notesAr": "• إضافة قسم أوامر الشراء (Purchase Orders - PO) مع التحويل المباشر لفاتورة شراء\n• إضافة أزرار (+ و -) للكميات وحقل اسم المستلم (Billing Name) في المبيعات\n• معالجة تحديث الأصناف والبنود تلقائياً في قسم المصاريف\n• إضافة عمود الرصيد بعد الحركة في تقرير حركات الصناديق",
+  "notesEn": "• Added Purchase Orders (PO) module with one-click conversion to Purchase Invoice\n• Added (+ / -) quantity buttons and optional Billing Name field in Sales\n• Fixed instant category and item list refresh in Expenses\n• Added Running Balance column to Safebox Ledger report",
   "isMandatory": true
 }
